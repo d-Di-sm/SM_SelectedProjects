@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #f4f4e6;
+  --color-cream-deep: #ecebd8;
+  --color-ink: #1b1b14;
+  --color-ink-soft: #45453a;
+  --color-brick: #8c4a2f;
+  --color-terra: #a85835;
+  --color-clay: #c88a63;
+  --color-line: #d6d5bf;
+
+  --font-sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-serif antialiased;
+}
+
+::selection {
+  @apply bg-brick text-cream;
+}
+
+.kicker {
+  @apply font-mono text-[11px] tracking-[0.18em] uppercase text-ink-soft;
+}
+
+.section-label {
+  @apply font-sans text-sm md:text-base font-medium tracking-[0.02em] uppercase;
+}
